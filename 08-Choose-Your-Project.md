@@ -4,7 +4,7 @@ Your tools are installed. Your environment is verified. Now comes the fun part: 
 
 The best first project is one you actually care about. Something you'd use yourself, or show a friend, or put on your profile. Motivation matters way more than complexity  - a simple project you finish beats an ambitious one you abandon.
 
----
+***
 
 ## Project Ideas
 
@@ -22,7 +22,7 @@ Build a website that's about you. It could showcase your interests, act as a por
 
 **Complexity:** Low  - great starting point.
 
----
+***
 
 ### 2. To-Do App
 
@@ -36,7 +36,7 @@ The classic first application. Build a task manager where you can add, complete,
 
 **Complexity:** Low–Medium.
 
----
+***
 
 ### 3. Quiz / Flashcard App
 
@@ -50,7 +50,7 @@ Build an interactive app that quizzes you on topics you choose  - vocabulary, hi
 
 **Complexity:** Medium.
 
----
+***
 
 ### 4. Discord Bot
 
@@ -64,7 +64,7 @@ Build a bot that lives in a Discord server and responds to commands. It could te
 
 **Complexity:** Medium.
 
----
+***
 
 ### 5. CLI Tool / Automation Script
 
@@ -78,16 +78,17 @@ Build a command-line tool that solves a real problem on your computer. Examples:
 
 **Complexity:** Low–Medium.
 
----
+***
 
 ## Have Your Own Idea?
 
 **Great.** The five options above are suggestions, not limits. If you have something else in mind  - maybe a simple game, a calculator, a recipe organizer, a habit tracker  - bring it to your first Claude Code session.
 
 Claude Code will help you figure out:
-- Is this a good fit for a first project? (Too simple? Too ambitious? Just right?)
-- What technologies would you need?
-- How to break it into manageable phases
+
+*   Is this a good fit for a first project? (Too simple? Too ambitious? Just right?)
+*   What technologies would you need?
+*   How to break it into manageable phases
 
 The only requirement: it should be something you can realistically build as a beginner and have a working version within a few weeks of sessions.
 
@@ -95,9 +96,9 @@ The only requirement: it should be something you can realistically build as a be
 
 If you're stuck, here's a simple framework:
 
-1. **Would you actually use this or show it to someone?** If yes, that's a strong signal.
-2. **Can you describe what it does in one sentence?** If not, it might be too complex for a first project.
-3. **Does it sound fun?** Seriously. You're going to spend time on this. Pick something that sounds interesting.
+1.  **Would you actually use this or show it to someone?** If yes, that's a strong signal.
+2.  **Can you describe what it does in one sentence?** If not, it might be too complex for a first project.
+3.  **Does it sound fun?** Seriously. You're going to spend time on this. Pick something that sounds interesting.
 
 Don't overthink it. You can always add features later, and the skills you learn transfer to any project.
 
@@ -105,11 +106,11 @@ Don't overthink it. You can always add features later, and the skills you learn 
 
 Once you've decided (or narrowed it down), move to the final page. In your first Claude Code session, you'll tell Claude what you want to build, and it will:
 
-- Help you refine the idea into a concrete plan
-- Set up the project structure
-- Adapt the `CLAUDE.md` file to your chosen project
-- Start teaching you, one step at a time
+*   Help you refine the idea into a concrete plan
+*   Set up the project structure
+*   Adapt the `CLAUDE.md` file to your chosen project
+*   Start teaching you, one step at a time
 
----
+***
 
 ← [Clone This Repo](07-Clone-This-Repo) | **Next:** [Your First Session](09-Your-First-Session) →

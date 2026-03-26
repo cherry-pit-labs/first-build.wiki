@@ -2,7 +2,7 @@
 
 Before we install anything, let's make sure you have what you need.
 
----
+***
 
 ## Hardware
 
@@ -36,9 +36,9 @@ This is the most important prerequisite, and you already have it  - you're here.
 
 A few things worth knowing before you start:
 
-- **You will feel lost sometimes.** That's completely normal. Even senior developers feel lost when they start something new. The difference is they've learned to be comfortable with the feeling.
-- **Every working developer searches for answers constantly.** "Googling the answer" isn't cheating  - it's a core skill. Asking your AI tutor is the same thing, just faster.
-- **Mistakes are the process, not a detour from it.** You learn more from errors than from things that work on the first try.
+*   **You will feel lost sometimes.** That's completely normal. Even senior developers feel lost when they start something new. The difference is they've learned to be comfortable with the feeling.
+*   **Every working developer searches for answers constantly.** "Googling the answer" isn't cheating  - it's a core skill. Asking your AI tutor is the same thing, just faster.
+*   **Mistakes are the process, not a detour from it.** You learn more from errors than from things that work on the first try.
 
 ## 🔒 Security Note
 
@@ -48,6 +48,6 @@ Over the course of this guide, you'll create accounts, generate keys, and instal
 
 The most important rule you'll learn: **never put secrets (passwords, API keys, tokens) in your code.** We'll teach you the right way to handle them.
 
----
+***
 
 ← [Home](Home) | **Next:** [Install VS Code](02-Install-VS-Code) →

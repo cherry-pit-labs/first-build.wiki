@@ -6,7 +6,7 @@ Imagine you're writing an essay and you save a new copy every time you make a bi
 
 **The save point analogy:** Think of Git commits like save points in a video game. You save before a boss fight so you can go back if things go badly. Same idea  - you commit before making a risky change so you can undo it if it breaks something.
 
----
+***
 
 ## Install Git
 
@@ -14,15 +14,17 @@ Imagine you're writing an essay and you save a new copy every time you make a bi
 <summary>Windows</summary>
 
 **GUI method:**
-1. Go to [git-scm.com](https://git-scm.com/)
-2. Click **Download for Windows**
-3. Run the installer. The defaults are fine for most settings, but pay attention to these:
-   - **Default editor:** Choose "Use Visual Studio Code as Git's default editor" if it's in the list
-   - **PATH environment:** Choose "Git from the command line and also from 3rd-party software" (usually the default)
-   - **Line ending conversions:** Choose "Checkout Windows-style, commit Unix-style line endings" (the default)
-4. Finish the install
+
+1.  Go to [git-scm.com](https://git-scm.com/)
+2.  Click **Download for Windows**
+3.  Run the installer. The defaults are fine for most settings, but pay attention to these:
+    *   **Default editor:** Choose "Use Visual Studio Code as Git's default editor" if it's in the list
+    *   **PATH environment:** Choose "Git from the command line and also from 3rd-party software" (usually the default)
+    *   **Line ending conversions:** Choose "Checkout Windows-style, commit Unix-style line endings" (the default)
+4.  Finish the install
 
 **CLI method:**
+
 ```powershell
 winget install Git.Git
 ```
@@ -33,12 +35,15 @@ winget install Git.Git
 <summary>Mac</summary>
 
 Open Terminal and run:
+
 ```bash
 xcode-select --install
 ```
+
 This installs Apple's Command Line Tools, which includes Git. Follow the prompts.
 
 Alternatively, if you install [Homebrew](https://brew.sh/) first:
+
 ```bash
 brew install git
 ```
@@ -86,8 +91,8 @@ Replace `Your Name` with your actual name and the email with the one you used fo
 
 An SSH key lets your computer prove its identity to GitHub without typing your password every time. It works in pairs:
 
-- **Public key**  - Like your email address. Safe to share. You'll give this to GitHub.
-- **Private key**  - Like your password. **Never share this with anyone.** It stays on your computer.
+*   **Public key**  - Like your email address. Safe to share. You'll give this to GitHub.
+*   **Private key**  - Like your password. **Never share this with anyone.** It stays on your computer.
 
 ### Generate the key:
 
@@ -97,65 +102,74 @@ ssh-keygen -t ed25519 -C "your.email@example.com"
 
 You'll see prompts like this:
 
-```
-Generating public/private ed25519 key pair.
-Enter file in which to save the key (/c/Users/you/.ssh/id_ed25519):
-Enter passphrase (empty for no passphrase):
-Enter same passphrase again:
-Your identification has been saved in /c/Users/you/.ssh/id_ed25519
-Your public key has been saved in /c/Users/you/.ssh/id_ed25519.pub
-```
+    Generating public/private ed25519 key pair.
+    Enter file in which to save the key (/c/Users/you/.ssh/id_ed25519):
+    Enter passphrase (empty for no passphrase):
+    Enter same passphrase again:
+    Your identification has been saved in /c/Users/you/.ssh/id_ed25519
+    Your public key has been saved in /c/Users/you/.ssh/id_ed25519.pub
 
 When it asks:
-- **File location:** Press Enter to accept the default
-- **Passphrase:** Type a passphrase (you won't see the characters - that's normal). This is an extra layer of security in case someone gets access to your computer. Choose something memorable.
+
+*   **File location:** Press Enter to accept the default
+*   **Passphrase:** Type a passphrase (you won't see the characters - that's normal). This is an extra layer of security in case someone gets access to your computer. Choose something memorable.
 
 ### Add it to GitHub:
 
-1. Copy your public key to your clipboard:
+1.  Copy your public key to your clipboard:
 
-   **Windows (Git Bash or PowerShell):**
-   ```bash
-   cat ~/.ssh/id_ed25519.pub
-   ```
-   You'll see something like this (one long line):
-   ```
-   ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG... your.email@example.com
-   ```
-   Select and copy the entire output.
+    **Windows (Git Bash or PowerShell):**
 
-   <details>
-   <summary>Mac</summary>
+    ```bash
+    cat ~/.ssh/id_ed25519.pub
+    ```
 
-   ```bash
-   pbcopy < ~/.ssh/id_ed25519.pub
-   ```
-   This copies it directly to your clipboard.
+    You'll see something like this (one long line):
 
-   </details>
+        ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG... your.email@example.com
 
-   <details>
-   <summary>Linux</summary>
+    Select and copy the entire output.
 
-   ```bash
-   cat ~/.ssh/id_ed25519.pub
-   ```
-   Select and copy the output. If you have `xclip`:
-   ```bash
-   xclip -selection clipboard < ~/.ssh/id_ed25519.pub
-   ```
+    <details>
+    <summary>Mac</summary>
 
-   </details>
+    ```bash
+    pbcopy < ~/.ssh/id_ed25519.pub
+    ```
 
-2. Go to **GitHub** → click your profile picture (top right) → **Settings** → **SSH and GPG keys** → **New SSH key**
-3. Give it a name (like "My Laptop")
-4. Paste your public key into the "Key" field
-5. Click **Add SSH key**
+    This copies it directly to your clipboard.
+
+    </details>
+
+    <details>
+    <summary>Linux</summary>
+
+    ```bash
+    cat ~/.ssh/id_ed25519.pub
+    ```
+
+    Select and copy the output. If you have `xclip`:
+
+    ```bash
+    xclip -selection clipboard < ~/.ssh/id_ed25519.pub
+    ```
+
+    </details>
+
+2.  Go to **GitHub** → click your profile picture (top right) → **Settings** → **SSH and GPG keys** → **New SSH key**
+
+3.  Give it a name (like "My Laptop")
+
+4.  Paste your public key into the "Key" field
+
+5.  Click **Add SSH key**
 
 **CLI method:** If you have the GitHub CLI (`gh`) installed and authenticated, you can do this in one command:
+
 ```bash
 gh ssh-key add ~/.ssh/id_ed25519.pub --title "My Laptop"
 ```
+
 > Don't have `gh` yet? Install it: `winget install GitHub.cli` (Windows), `brew install gh` (Mac), or `sudo apt install gh` (Linux). Then run `gh auth login` to authenticate.
 
 ### Verify it works:
@@ -172,6 +186,6 @@ If you see a warning about "authenticity of host" the first time  - type `yes`. 
 
 Your SSH key is like a digital ID card. The **private key** file (`id_ed25519`  - no `.pub` extension) should never leave your computer. Never paste it anywhere, never email it, never commit it to a repo. The **public key** (`id_ed25519.pub`) is safe to share  - it's designed to be given out. The passphrase you set adds one more layer: even if someone steals the private key file, they still need the passphrase to use it.
 
----
+***
 
 ← [Install VS Code](02-Install-VS-Code) | **Next:** [GitHub Basics](04-GitHub-Basics) →
